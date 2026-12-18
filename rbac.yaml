@@ -107,6 +107,12 @@ orgs:
   members:
   - username: Krishna Thite
     role: owner
+- name: personal
+  display_name: Personal
+  description: Created for Richard Raszka
+  members:
+  - username: rsraszka
+    role: owner
 users:
 - username: admin
   auth_provider: local
@@ -145,6 +151,8 @@ users:
 - username: bing.huang
   auth_provider: local
 - username: Krishna Thite
+  auth_provider: local
+- username: rsraszka
   auth_provider: local
 roles:
 - name: owner
